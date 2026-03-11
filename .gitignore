@@ -1,0 +1,15 @@
+# Build outputs
+kvs-base
+kvs
+bench/bench
+
+# Persistence files generated at runtime
+redis.dat
+redis.wal
+
+# macOS noise
+.DS_Store
+
+# Editor scratch files
+*.o
+*.d
